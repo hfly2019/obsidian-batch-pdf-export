@@ -1,0 +1,19 @@
+{
+  "name": "obsidian-batch-pdf-export",
+  "version": "1.3.0",
+  "description": "Batch export multiple markdown files or entire folders to PDF powered by Obsidian's native PDF engine.",
+  "author": "hfly2019",
+  "license": "MIT",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild main.ts --bundle --platform=node --external:obsidian --external:electron --format=cjs --target=node18 --outfile=main.js",
+    "dev": "esbuild main.ts --bundle --platform=node --external:obsidian --external:electron --format=cjs --target=node18 --outfile=main.js --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "obsidian": "^1.5.0",
+    "typescript": "^5.0.0"
+  }
+}
